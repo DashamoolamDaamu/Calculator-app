@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.example.calculator.app-release-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.calculator.app-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
